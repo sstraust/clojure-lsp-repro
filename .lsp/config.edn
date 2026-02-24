@@ -1,0 +1,3 @@
+{
+ :classpath-config-paths ["typeytypetypetype/examples"]
+ :linters {:custom {typeytypetypetype.examples/example-linter {:level :info}}}}
